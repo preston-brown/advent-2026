@@ -16,7 +16,7 @@ class Forest:
     def get_trees(self):
         return list(self._trees)
 
-    def get_tree_to_south_east(self, row, col):
+    def get_trees_to_south_east(self, row, col):
         return [t for t in self._trees if t.row >= row and t.col > col]
 
     def tree_exists(self, row, col):
@@ -43,7 +43,7 @@ def get_forest(lines) -> Forest:
 def count_squares(forest: Forest):
     result = 0
     for nw in forest.get_trees():
-        for ne in forest.get_tree_to_south_east(nw.row, nw.col):
+        for ne in forest.get_trees_to_south_east(nw.row, nw.col):
             dx = ne.col - nw.col
             dy = ne.row - nw.row
             if forest.tree_exists(nw.row + dx, nw.col - dy) and forest.tree_exists(
