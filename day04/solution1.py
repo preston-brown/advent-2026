@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-from collections import defaultdict
-
 
 def run(lines):
     result = 0
