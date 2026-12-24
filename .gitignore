@@ -1,3 +1,4 @@
 input*.txt
+junk.txt
 __pycache__/
 .vscode/

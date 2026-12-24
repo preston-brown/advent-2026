@@ -13,7 +13,10 @@ def run(lines):
     for row in range(len(grid)):
         for col in range(len(grid)):
             if grid[row][col] is None:
-                grid[row][col] = determine_node(row, col, neighbor_map, grid)
+                grid[row][col] = determine_node(row, col, neighbor_map, grid)\
+    # we got lucky here that rotating was enough
+    # due the randomly selected corner-adjacent nodes, we could have
+    # also needed a transformation along the diagonal
     for _ in range(4):
         grid = rotate_grid(grid)
         node_1 = find_coordinates(grid, 1)
