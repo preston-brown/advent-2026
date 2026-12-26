@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 import re
 
-from sympy import Eq, linsolve, parse_expr, solve, Symbol, symbols
+from sympy import Eq, parse_expr, solve, Symbol
 
 LOCATION_PATTERN = re.compile(r"([A-Z]+) is at ([0-9]+),([0-9]+)")
 OFFSET_PATTERN = re.compile(r"([A-Z]+) is ([0-9+-]+),([0-9+-]+) from ([A-Z]+)")
